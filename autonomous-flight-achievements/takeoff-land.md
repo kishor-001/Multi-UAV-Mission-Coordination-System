@@ -18,7 +18,6 @@ The drone was configured to operate in `AUTO` mode through MAVROS, with the take
 ## Demonstration
 
 - **LinkedIn post:** [View the takeoff-and-land update](https://lnkd.in/p/gDKXjMgT)
-- **Video:** [Watch the takeoff-and-land demonstration](./media/takeoff-land.mp4)
 
 > Replace `LINKEDIN_POST_URL` with the URL of your LinkedIn post. Add your video at `media/takeoff-land.mp4`, or change the video link above to match the location and filename you choose.
 
