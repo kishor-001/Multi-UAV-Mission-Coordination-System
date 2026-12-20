@@ -1,7 +1,8 @@
-
 # Autonomous Takeoff and Landing
 
-A practical autonomous flight milestone completed as part of the **Multi-UAV Mission Coordination System** for **NIDAR 2026–27**.
+**LinkedIn Demonstration:** [Watch the flight demonstration](https://lnkd.in/p/gDKXjMgT)
+
+The first autonomous flight milestone achieved as part of the **NIDAR 2026–27** challenge.
 
 ## Flight Configuration
 
@@ -44,24 +45,3 @@ Successfully completed the initial autonomous flight test.
 - **Hover Duration:** 30 seconds
 - **Flight Mode:** `AUTO`
 - **Result:** Successful takeoff, hover, and landing.
-
-## Demonstration
-
-- **LinkedIn Post:** [View the flight milestone](LINKEDIN_POST_URL)
-- **Flight Demonstration:** [Watch the video](./media/takeoff-land.mp4)
-
-## Related Project
-
-This milestone is part of the [Multi-UAV Mission Coordination System](../../README.md), developed for NIDAR 2026–27.
-
-## Team
-
-- [Kishor Kumar](https://github.com/kishor-001)
-- [Gideon Jacob](https://github.com/gideon-jacob)
-- [Pawan Sai](https://github.com/pawansai-code)
-
-
-
-
-
-
