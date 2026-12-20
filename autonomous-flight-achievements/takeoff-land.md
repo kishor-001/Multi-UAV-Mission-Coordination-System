@@ -1,3 +1,4 @@
+
 # Autonomous Takeoff and Landing
 
 A practical autonomous flight milestone completed as part of the **Multi-UAV Mission Coordination System** for **NIDAR 2026–27**.
@@ -16,6 +17,8 @@ A practical autonomous flight milestone completed as part of the **Multi-UAV Mis
 The drone was configured to operate in `AUTO` mode through MAVROS, with the takeoff altitude set to 4 meters. The altitude is configurable and can be adjusted for different test requirements.
 
 ## Demonstration
+
+
 
 - **LinkedIn post:** [View the takeoff-and-land update](https://lnkd.in/p/gDKXjMgT)
 
