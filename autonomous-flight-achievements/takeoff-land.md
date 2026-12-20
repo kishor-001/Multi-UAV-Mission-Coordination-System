@@ -7,27 +7,61 @@ A practical autonomous flight milestone completed as part of the **Multi-UAV Mis
 
 | Parameter | Value |
 |---|---|
-| Middleware / communication | MAVROS |
-| Flight mode | `AUTO` |
-| Takeoff altitude | `4 meters` |
-| Altitude setting | Configurable parameter |
+| Flight Controller Firmware | ArduPilot |
+| Robotics Middleware | ROS 2 |
+| Communication Interface | MAVROS |
+| Flight Mode | `AUTO` |
+| Takeoff Altitude | 4 meters |
+| Hover Duration | 30 seconds |
+| Altitude Setting | Configurable Parameter |
 
-## Mission Summary
+## Mission Objective
 
-The drone was configured to operate in `AUTO` mode through MAVROS, with the takeoff altitude set to 4 meters. The altitude is configurable and can be adjusted for different test requirements.
+The objective was to establish a basic autonomous flight workflow using ROS 2 and MAVROS.
+
+- Autonomous takeoff
+- Hover at the target altitude
+- Autonomous landing
+
+## Challenges Faced
+
+During the initial integration and testing, we encountered several issues:
+
+- MAVROS connection issues.
+- Pre-arm check failures.
+- Service timeouts during flight commands.
+- ROS 2 topics not publishing as expected.
+
+**Debugging and Troubleshooting:**
+
+Spent time debugging MAVROS connectivity, checking ROS 2 topics, monitoring services, and understanding the communication between ROS 2 and the flight controller.
+
+## Test Results
+
+Successfully completed the initial autonomous flight test.
+
+- **Takeoff Altitude:** 4 meters
+- **Hover Duration:** 30 seconds
+- **Flight Mode:** `AUTO`
+- **Result:** Successful takeoff, hover, and landing.
 
 ## Demonstration
 
-
-
-- **LinkedIn post:** [View the takeoff-and-land update](https://lnkd.in/p/gDKXjMgT)
-
-> Replace `LINKEDIN_POST_URL` with the URL of your LinkedIn post. Add your video at `media/takeoff-land.mp4`, or change the video link above to match the location and filename you choose.
-
-## Evidence
-
-Add relevant screenshots, telemetry captures, and flight-test notes here as the validation record grows.
+- **LinkedIn Post:** [View the flight milestone](LINKEDIN_POST_URL)
+- **Flight Demonstration:** [Watch the video](./media/takeoff-land.mp4)
 
 ## Related Project
 
-This achievement is part of the [Multi-UAV Mission Coordination System](../README.md).
+This milestone is part of the [Multi-UAV Mission Coordination System](../../README.md), developed for NIDAR 2026–27.
+
+## Team
+
+- [Kishor Kumar](https://github.com/kishor-001)
+- [Gideon Jacob](https://github.com/gideon-jacob)
+- [Pawan Sai](https://github.com/pawansai-code)
+
+
+
+
+
+
